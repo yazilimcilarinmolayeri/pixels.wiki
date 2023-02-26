@@ -1,5 +1,3 @@
-# Rate Limits
-
 To ensure that the person with the best internet connection cannot overthrow the board, we set up some rate limits that you have to respect. We use headers to communicate our current rate limit setup.
 
 For example:
