@@ -1,5 +1,3 @@
-# Authentication
-
 ## Keeping your token safe
 
 Your API token is for you and only you. Please make sure that you keep your token secret because if someone else knows your token that means they can make requests as if they are you.
