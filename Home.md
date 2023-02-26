@@ -1,5 +1,3 @@
-# YMY Discord Pixels
-
 ## Welcome to YMY Discord Pixels!
 
 The core idea of Pixels is to have a collaborative canvas, where users paint pixel by pixel, by POSTing co-ordinates and a color code to an API.
