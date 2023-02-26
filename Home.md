@@ -23,9 +23,9 @@ You'll find a couple of channels inside the [Yazılımcıların Mola Yeri Discor
 
 ## Guides
 
-- [Authentication]()
-- [Rate Limits]()
-- [Reading the Canvas]()
-- [Setting a Pixel]()
-- [I Leaked My Token!]()
+- [Authentication](https://github.com/yazilimcilarinmolayeri/pixels/wiki/Authentication)
+- [Rate Limits](https://github.com/yazilimcilarinmolayeri/pixels/wiki/Rate-Limits)
+- [Reading the Canvas](https://github.com/yazilimcilarinmolayeri/pixels/wiki/Reading-the-Canvas)
+- [Setting a Pixel](https://github.com/yazilimcilarinmolayeri/pixels/wiki/Setting-a-Pixel)
+- [I Leaked My Token!](https://github.com/yazilimcilarinmolayeri/pixels/wiki/I-Leaked-My-Token!)
 ***
