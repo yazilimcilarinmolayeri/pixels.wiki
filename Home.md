@@ -8,7 +8,7 @@ With that said however, users of all experience levels are both welcome and enco
 
 ## API Documentation
 
-You can find documentation for interacting with the API [here](http://pixels.ymy.privatedns.org/docs), some getting started guides are included below as well.
+You can find documentation for interacting with the API [here](https://pixels.yazilimcilarinmolayeri.com/docs), some getting started guides are included below as well.
 
 ## Source Code
 
