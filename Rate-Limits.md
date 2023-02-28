@@ -7,7 +7,7 @@ HEADERS = {
 }
 
 result = requests.get(
-  "http://pixels.ymy.privatedns.org/canvas/pixels",
+  "https://pixels.yazilimcilarinmolayeri.com/canvas/pixels",
   headers=HEADERS
 )
 
