@@ -2,7 +2,7 @@
 
 Your API token is for you and only you. Please make sure that you keep your token secret because if someone else knows your token that means they can make requests as if they are you.
 
-If you do accidentally show your token don't fear as we have filters in place that will catch it and reset your token for you. On the off chance that you expose your token, not in the Python Discord guild, head to https://pixels.yazilimcilarinmolayeri.com/authorize to get a new key. Revisiting this webpage will invalidate your old token and create a new one for you.
+If you do accidentally show your token don't fear as we have filters in place that will catch it and reset your token for you. On the off chance that you expose your token, not in the YMY Discord guild, head to https://pixels.yazilimcilarinmolayeri.com/authorize to get a new key. Revisiting this webpage will invalidate your old token and create a new one for you.
 
 ## Fetching your token
 
